@@ -1,19 +1,19 @@
 class AntigravityZh < Formula
   desc "Launch Antigravity App with its built-in Simplified Chinese interface"
   homepage "https://github.com/tobemaster56/antigravity-zh"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_arm do
     url "https://github.com/tobemaster56/antigravity-zh/releases/download/v#{version}/antigravity-zh-macos-arm64",
         using: :nounzip
-    sha256 "584a291ce82f32f1aebe9028387b03007f788964d547c24a21baec9e1c609f97"
+    sha256 "677c3997a2c338fccde147410663ea203a511eb9ef11c9c9b7c85c8d2328d688"
   end
 
   on_intel do
     url "https://github.com/tobemaster56/antigravity-zh/releases/download/v#{version}/antigravity-zh-macos-x64",
         using: :nounzip
-    sha256 "2d4f20bdd9257408299472d82f4481ac42abdbd1172951bec1fc688d2da789ca"
+    sha256 "ba766f49813e05982e920889377be6aa5f2b1448d3234c0617e16cbac83fed00"
   end
 
   depends_on :macos
@@ -30,6 +30,6 @@ class AntigravityZh < Formula
   end
 
   test do
-    assert_match "antigravity-zh", shell_output("#{bin}/antigravity-zh --help")
+    assert_match "--debug", shell_output("#{bin}/antigravity-zh --help")
   end
 end
