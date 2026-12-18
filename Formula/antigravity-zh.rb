@@ -1,19 +1,19 @@
 class AntigravityZh < Formula
   desc "Launch Antigravity App with its built-in Simplified Chinese interface"
   homepage "https://github.com/tobemaster56/antigravity-zh"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_arm do
     url "https://github.com/tobemaster56/antigravity-zh/releases/download/v#{version}/antigravity-zh-macos-arm64",
         using: :nounzip
-    sha256 "8357b92ae45329edf00b07fa66a7f35f5e39e128e92cc954cdd47cd219738dfd"
+    sha256 "584a291ce82f32f1aebe9028387b03007f788964d547c24a21baec9e1c609f97"
   end
 
   on_intel do
     url "https://github.com/tobemaster56/antigravity-zh/releases/download/v#{version}/antigravity-zh-macos-x64",
         using: :nounzip
-    sha256 "59a17f2065034d7c6c539f99270f5dae668fe934b4481a8cd662cb53e45499ed"
+    sha256 "2d4f20bdd9257408299472d82f4481ac42abdbd1172951bec1fc688d2da789ca"
   end
 
   depends_on :macos
