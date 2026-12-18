@@ -1,6 +1,6 @@
 # tobemaster56/homebrew-tap
 
-Personal Homebrew tap for [@tobemaster56](https://github.com/tobemaster56)'s macOS apps.
+Personal Homebrew tap for [@tobemaster56](https://github.com/tobemaster56)'s macOS apps and command-line tools.
 
 ## Usage
 
@@ -13,6 +13,15 @@ Or, in one shot:
 
 ```bash
 brew install --cask tobemaster56/tap/app-clone
+```
+
+## Command-line tools
+
+Install [antigravity-zh](Formula/antigravity-zh.rb) to launch [Antigravity App in Simplified Chinese](https://github.com/tobemaster56/antigravity-zh). Save your work and quit the original app before launching.
+
+```bash
+brew install tobemaster56/tap/antigravity-zh
+antigravity-zh
 ```
 
 ## Casks
@@ -32,4 +41,4 @@ xattr -cr "/Applications/App Clone.app"
 
 ## License
 
-Each cask points at a separate upstream project; see the linked source repository for licensing terms.
+Each package points at a separate upstream project; see the linked source repository for licensing terms.
